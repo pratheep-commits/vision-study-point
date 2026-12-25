@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #073f32;
+  --color-forest-light: #0d5948;
+  --color-forest-dark: #042920;
+  --color-coral: #ff7058;
+  --color-coral-hover: #f25c43;
+  --color-cream: #f7f1e6;
+  --color-cream-dark: #ede3d2;
+  --color-gold: #e8b75b;
+  --color-ink: #172a24;
+  --color-ink-muted: #4b5e58;
+
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
+}
+
+:root {
+  --vsp-forest: #073f32;
+  --vsp-coral: #ff7058;
+  --vsp-cream: #f7f1e6;
+  --vsp-gold: #e8b75b;
+  --vsp-white: #ffffff;
+  --vsp-ink: #172a24;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--vsp-ink);
+    background-color: var(--vsp-cream);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Soft glassmorphism utility */
+.glass-surface {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.glass-dark {
+  background: rgba(7, 63, 50, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
